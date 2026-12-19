@@ -24,6 +24,12 @@ The frontend is hosted on GitHub Pages. The backend API is intended to be hosted
 
 ![Deepfake Shield mobile view](assets/screenshots/mobile.png)
 
+### Using the app
+
+After selecting a supported video, the detection workspace shows the selected file and enables analysis.
+
+![Selecting a video for deepfake detection](assets/screenshots/using-the-app.png)
+
 ## How to use the app
 
 1. Open the [live application](https://mj-20-4.github.io/Deepfake-detection-main/).
