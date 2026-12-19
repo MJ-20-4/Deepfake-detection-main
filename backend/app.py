@@ -17,7 +17,12 @@ load_dotenv()
 
 app = Flask(__name__)
 app.config["MAX_CONTENT_LENGTH"] = 100 * 1024 * 1024  # 100 MB
-CORS(app)
+allowed_origins = [
+    origin.strip()
+    for origin in os.getenv("ALLOWED_ORIGINS", "*").split(",")
+    if origin.strip()
+]
+CORS(app, origins=allowed_origins)
 
 model_id = "Naman712/Deep-fake-detection"
 token = os.getenv("HUGGINGFACE_TOKEN")

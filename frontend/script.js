@@ -5,7 +5,10 @@ const heroScanButton = document.getElementById('heroScanButton');
 const reportFraudBtn = document.getElementById('reportFraudBtn');
 const uploadBoxText = document.getElementById('upload-box-text');
 
-const apiUrl = 'http://127.0.0.1:5000';
+const isLocal = ['localhost', '127.0.0.1'].includes(window.location.hostname);
+const apiUrl = isLocal
+  ? 'http://127.0.0.1:5000'
+  : 'https://MJ-20-04-deepfake-shield-api.hf.space';
 
 // ==========================================
 // STATE GRAPHICS DISPLAY HANDLERS
