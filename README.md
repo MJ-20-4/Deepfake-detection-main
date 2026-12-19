@@ -4,15 +4,25 @@ Deepfake Shield is a web application for checking whether a video may contain sy
 
 ## Live application
 
-**Use the deployed app:** https://mj-20-4.github.io/Deepfake-detection-main/
+**[Open the live Deepfake Shield app](https://mj-20-4.github.io/Deepfake-detection-main/)**
 
 The frontend is hosted on GitHub Pages. The backend API is intended to be hosted at:
 
-**Backend API:** https://MJ-20-04-deepfake-shield-api.hf.space
+**[View the Deepfake Shield backend API](https://MJ-20-04-deepfake-shield-api.hf.space/health)**
 
-## App preview
+## Using the app
 
-![Deepfake Shield detection workspace](assets/screenshots/detection-workspace.png)
+### 1. Select a video
+
+Choose a supported video file, then select **Analyze now**.
+
+![Video selection in the Deepfake Shield detection workspace](assets/screenshots/select-video.png)
+
+### 2. Review the result
+
+The report shows the overall risk, model confidence, and classification summary.
+
+![Deepfake Shield detection result](assets/screenshots/detection-result.png)
 
 ## How to use the app
 
