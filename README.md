@@ -10,25 +10,9 @@ The frontend is hosted on GitHub Pages. The backend API is intended to be hosted
 
 **Backend API:** https://MJ-20-04-deepfake-shield-api.hf.space
 
-## Screenshots
-
-### Home
-
-![Deepfake Shield home page](assets/screenshots/home.png)
-
-### Detection workspace
+## App preview
 
 ![Deepfake Shield detection workspace](assets/screenshots/detection-workspace.png)
-
-### Mobile view
-
-![Deepfake Shield mobile view](assets/screenshots/mobile.png)
-
-### Using the app
-
-After selecting a supported video, the detection workspace shows the selected file and enables analysis.
-
-![Selecting a video for deepfake detection](assets/screenshots/using-the-app.png)
 
 ## How to use the app
 
